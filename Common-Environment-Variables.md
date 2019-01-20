@@ -1,5 +1,4 @@
 
-
 ## [GCC](https://gcc.gnu.org/onlinedocs/gcc-8.2.0/gcc/Environment-Variables.html)
 
 ### `LIBRARY_PATH`
@@ -24,5 +23,6 @@ The remaining environment variables apply only when preprocessing the particular
 - `FFLAGS`: Extra flags to give to the Fortran compiler.
 - `LDFLAGS`: Extra flags to give to compilers when they are supposed to invoke the linker, `ld`, such as `-L`. Libraries (`-lfoo`) should be added to the `LDLIBS` variable instead.
 
-
-
+See also:
+[automake](https://www.gnu.org/software/automake/manual/html_node/Standard-Configuration-Variables.html),
+[autoconf](https://www.gnu.org/software/autoconf/manual/autoconf.html#Environment-Variable-Index)

@@ -19,12 +19,12 @@ ex:
 ```
 
 - `jdk-1.8` is the _unique_ name of a package.
-- keys start with `__` are reserved; while others (usually capitalized) are directly used for environment variables.
+- keys start with `__` are reserved; while others (usually uppercase) are directly used for environment variables.
   - `__keywords` (list of string): provide short alias(es) of a package.
   - `__prefix` (string): use for `{PREFIX}` string interpolation.
   - `__cmd` (string): direct command execution.
   - `__meta` (string): apply a meta template from `meta.json`.
-- the value of an environment variable could be a string or a list of string
+- the value of an environment variable could be a string or a list of string.
 - string interpolation
   - `{HOME}`: defined by the environment variable `$HOME`.
   - `{PREFIX}`: defined by `__prefix` value.
@@ -47,8 +47,8 @@ ex:
 ```
 
 - `gcc` is the unique name of a meta package.
-- keys start with `__` are reserved; while others (usually capitalized) are directly used for environment variables.
+- keys start with `__` are reserved; while others (usually uppercase) are directly used for environment variables.
   - `__keywords` (list of string): provide short alias(es) of a meta package.
   - `__cmd` (string): direct command execution.
-- the value of an environment variable could be a string or a list of string
+- the value of an environment variable could be a string or a list of string.
 - strings can be prepared for further string interpolations.

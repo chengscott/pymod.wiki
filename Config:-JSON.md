@@ -21,7 +21,7 @@ ex:
 
 - `intel-compiler` is the _unique_ name of a package.
 - keys start with `__` are reserved; while others (usually capitalized) are directly used for environment variables.
-  - `__keywords`: provide short alias(es) of a package, could be a string or a list of string.
+  - `__keywords` (list of string): provide short alias(es) of a package.
   - `__prefix` (string): use for `{PREFIX}` string interpolation.
   - `__cmd` (string): direct command execution.
   - `__meta` (string): apply a meta template from `meta.json`.
@@ -50,6 +50,7 @@ ex:
 
 - `intel` is the unique name of a meta package.
 - keys start with `__` are reserved; while others (usually capitalized) are directly used for environment variables.
+  - `__keywords` (list of string): provide short alias(es) of a meta package.
   - `__cmd` (string): direct command execution.
 - the value of an environment variable could be a string or a list of string
 - strings can be prepared for further string interpolations.

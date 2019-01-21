@@ -5,21 +5,20 @@ Define all available packages.
 ex:
 ```json
 {
-  "intel-compiler": {
-    "__keywords": "intel",
-    "__prefix": "/opt/intel/2018",
-    "__cmd": "source {PREFIX}/bin/compilervars.sh intel64"
+  "jdk-1.8": {
+    "__prefix": "{HOME}/.local/jdk1.8.0",
+    "__meta": "standard",
+    "JAVA_HOME": "{PREFIX}"
   },
-  "cuda-9.2": {
-    "__keywords": ["cuda", "cuda9"],
-    "__prefix": "{HOME}/.local/cuda/9.2",
-    "__meta": "standard-64",
-    "CUDA_HOME": "{PREFIX}"
+  "intel-2019": {
+    "__keywords": ["intel"],
+    "__prefix": "/opt/intel/2019",
+    "__cmd": "source {PREFIX}/bin/compilervars.sh intel64"
   }
 }
 ```
 
-- `intel-compiler` is the _unique_ name of a package.
+- `jdk-1.8` is the _unique_ name of a package.
 - keys start with `__` are reserved; while others (usually capitalized) are directly used for environment variables.
   - `__keywords` (list of string): provide short alias(es) of a package.
   - `__prefix` (string): use for `{PREFIX}` string interpolation.
@@ -36,19 +35,18 @@ Define meta package templates.
 
 ex:
 ```json
-
 {
-  "intel": {
-    "__cmd": "source {PREFIX}/bin/compilervars.sh intel64"
-  },
   "gcc": {
     "LD_LIBRARY_PATH": ["{PREFIX}/lib", "{PREFIX}/lib64", "{PREFIX}/libexec"],
     "PATH": "{PREFIX}/bin"
+  },
+  "intel": {
+    "__cmd": "source {PREFIX}/bin/compilervars.sh intel64"
   }
 }
 ```
 
-- `intel` is the unique name of a meta package.
+- `gcc` is the unique name of a meta package.
 - keys start with `__` are reserved; while others (usually capitalized) are directly used for environment variables.
   - `__keywords` (list of string): provide short alias(es) of a meta package.
   - `__cmd` (string): direct command execution.
